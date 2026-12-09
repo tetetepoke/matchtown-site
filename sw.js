@@ -1,4 +1,4 @@
-const cacheName = 'matchtown-shell-255d5bd237296815'
+const cacheName = 'matchtown-shell-a5787e9117c7d583'
 const root = new URL('./', self.location.href)
 const shellFiles = ['logo.svg', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']
 
